@@ -1,5 +1,15 @@
-*.pem
-.terraform
-.terraform.lock.hcl
+# Terraform
+.terraform/
 *.tfstate
 *.tfstate.backup
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+
+# Ansible
+*.pem
+*.retry
+inventory
+
+# Outros
+.DS_Store
